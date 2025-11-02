@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+:root {
+  --blue: #4dabf7;
+  --yellow: #ffe066;
+  --orange: #ffa94d;
+  --purple: #845ef7;
+  --card: #e7f5ff;
+  --text: #333;
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #cce3ff url('https://www.transparenttextures.com/patterns/cloudy-day.png');
+  background-size: contain;
+  color: var(--text);
+}
+
+/* Header */
+header.banner {
+  background: linear-gradient(90deg, var(--blue), var(--yellow));
+  padding: 1.2rem;
+  text-align: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.8rem;
+  border-bottom: 4px solid var(--orange);
+}
+
+/* Navigation */
+nav {
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0.8rem;
+}
+nav a {
+  color: var(--purple);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+nav a:hover {
+  color: var(--orange);
+}
+
+/* Container & Cards */
+.container {
+  max-width: 1000px;
+  margin: 1.5rem auto;
+  padding: 1rem;
+}
+.card {
+  background: var(--card);
+  padding: 1.2rem;
+  border-radius: var(--radius);
+  margin: 1rem 0;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+.button {
+  background: var(--orange);
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 0.6rem 1.2rem;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: transform 0.2s ease, background 0.3s;
+}
+.button:hover {
+  background: var(--yellow);
+  color: #000;
+  transform: scale(1.08);
+}
+
+/* Tables */
+.schedule-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.schedule-table th, .schedule-table td {
+  text-align: left;
+  padding: 0.5rem 0.8rem;
+  border-bottom: 1px solid #b5d9f7;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 1rem;
+  color: #444;
+  background: #fff9db;
+  border-top: 4px solid var(--orange);
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  header.banner { font-size: 1.4rem; }
+  .container { padding: 0.8rem; }
+}
